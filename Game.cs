@@ -57,8 +57,6 @@ public class Game
                 DebugLog.Enabled = !DebugLog.Enabled;
                 return "Журнал отладки: " + (DebugLog.Enabled ? "включён" : "выключен") + ".";
             case "monsters": return Renderer.MonstersText(this);
-            case "gold": return Cheats.GiveGold(this);          // для отладки
-            case "tp": return Cheats.Teleport(this, number);    // для отладки
             case "help": return Commands.Help;
             default: return "Неизвестная команда. Введите help.";
         }

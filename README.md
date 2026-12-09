@@ -155,7 +155,7 @@ y = 9   ##########
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
 | 1. Режим бога | Game.cs, Player.cs | case "god" в Game.Execute, свойство Player.GodMode, метод Player.ToggleGodMode, проверка if (GodMode) в Player.TakeDamage |
-| 2. Читы | | |
+| 2. Читы | Cheats.cs (удалён), Game.cs | класс Cheats целиком (константа GoldAmount, методы GiveGold и Teleport), case "gold" и case "tp" в Game.Execute |
 | 3. Отладочный журнал | | |
 
 ## Как выполнить
