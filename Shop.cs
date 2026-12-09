@@ -48,7 +48,6 @@ public class Shop
             return "Не хватает золота: нужно " + item.Price + ", у вас " + player.Gold + ".";
 
         player.Bag.Add(item);
-        DebugLog.Write("покупка: " + item.Name + ", золота осталось " + player.Gold);
         return "Вы купили: " + item.Name + " за " + item.Price + " зол.";
     }
 }

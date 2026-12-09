@@ -33,7 +33,6 @@ public class Game
         if (IsOver)
             return "Игра окончена.";
 
-        DebugLog.Write("команда: " + line);
         string word = Commands.Word(line);
         int number = Commands.Number(line);
         LastCommand = line;
@@ -53,9 +52,6 @@ public class Game
 
             case "i": return Renderer.BagText(Player);
             case "shop": return Renderer.ShopText(Shop);
-            case "debug":                                         // для отладки
-                DebugLog.Enabled = !DebugLog.Enabled;
-                return "Журнал отладки: " + (DebugLog.Enabled ? "включён" : "выключен") + ".";
             case "monsters": return Renderer.MonstersText(this);
             case "help": return Commands.Help;
             default: return "Неизвестная команда. Введите help.";

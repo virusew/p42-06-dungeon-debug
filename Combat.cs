@@ -21,7 +21,6 @@ public static class Combat
         if (damage < MinDamage)
             damage = MinDamage;
         monster.TakeDamage(damage);
-        DebugLog.Write(monster.Name + ": -" + damage + " HP, осталось " + monster.Health);
 
         if (!monster.IsAlive)
         {
@@ -40,7 +39,6 @@ public static class Combat
         if (damage < 0)
             damage = 0;
         player.TakeDamage(damage);
-        DebugLog.Write("игрок: -" + damage + " HP, осталось " + player.Health);
         return monster.Name + " бьёт вас (-" + damage + ").";
     }
 }

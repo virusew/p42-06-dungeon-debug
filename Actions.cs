@@ -29,7 +29,6 @@ public static class Actions
             return "Выход заперт. Нужен ключ.";
 
         player.MoveTo(newX, newY);
-        DebugLog.Write("игрок на клетке (" + newX + ", " + newY + ")");
         string message = "Вы перешли на клетку (" + newX + ", " + newY + ").";
 
         if (game.Map.IsTrap(newX, newY))

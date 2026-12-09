@@ -156,7 +156,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Режим бога | Game.cs, Player.cs | case "god" в Game.Execute, свойство Player.GodMode, метод Player.ToggleGodMode, проверка if (GodMode) в Player.TakeDamage |
 | 2. Читы | Cheats.cs (удалён), Game.cs | класс Cheats целиком (константа GoldAmount, методы GiveGold и Teleport), case "gold" и case "tp" в Game.Execute |
-| 3. Отладочный журнал | | |
+| 3. Отладочный журнал | DebugLog.cs (удалён), Game.cs, Actions.cs, Combat.cs, Shop.cs | класс DebugLog целиком (поле Enabled, методы Write и Dump), case "debug" в Game.Execute, вызовы DebugLog.Write в Game.Execute, Actions.Move, Combat.PlayerAttacks, Combat.MonsterAttacks и Shop.Buy |
 
 ## Как выполнить
 
