@@ -59,9 +59,6 @@ public class Game
             case "monsters": return Renderer.MonstersText(this);
             case "gold": return Cheats.GiveGold(this);          // для отладки
             case "tp": return Cheats.Teleport(this, number);    // для отладки
-            case "god":                                           // для отладки
-                Player.ToggleGodMode();
-                return "Режим бога: " + (Player.GodMode ? "включён" : "выключен") + ".";
             case "help": return Commands.Help;
             default: return "Неизвестная команда. Введите help.";
         }

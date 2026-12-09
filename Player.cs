@@ -13,7 +13,6 @@ public class Player
     public int Steps { get; private set; }      // сколько шагов сделал игрок
     public Item Weapon { get; private set; }    // оружие в руках; null — оружия нет
     public Item Shield { get; private set; }    // надетая броня; null — брони нет
-    public bool GodMode { get; private set; }   // режим бога (для отладки): урон не проходит
     public Inventory Bag { get; }               // сумка с предметами
     public int Kills { get; private set; }      // сколько монстров убил игрок
     public int Hunger { get; private set; }     // сытость; 0 — игрок голодает
@@ -63,9 +62,6 @@ public class Player
     // Игрок получает урон. Здоровье не опускается ниже 0.
     public void TakeDamage(int amount)
     {
-        if (GodMode)
-            return;
-
         Health -= amount;
         if (Health < 0)
             Health = 0;
@@ -114,12 +110,6 @@ public class Player
     public void AddKill()
     {
         Kills++;
-    }
-
-    // Включает и выключает режим бога.
-    public void ToggleGodMode()
-    {
-        GodMode = !GodMode;
     }
 
     // Берёт оружие в руки.
